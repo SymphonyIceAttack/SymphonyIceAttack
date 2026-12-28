@@ -42,10 +42,10 @@ Welcome to my GitHub page — the constant is change. I build **VTuber & live-st
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
 | [**CrawlClaim**](https://github.com/SymphonyIceAttack/CrawlClaim) ([npm](https://www.npmjs.com/package/crawlclaim)) | TypeScript · Node.js | CLI (`npx crawlclaim`) comparing what `robots.txt` declares for AI crawlers vs. what raw HTTP responses each AI crawler UA actually receives, plus shareable PNG cards. |
-| [**pytoexe**](https://github.com/SymphonyIceAttack/pytoexe) ([Web](https://pytoexe.top/)) | Next.js · GitHub Actions | Convert Python files to Windows `.exe` executables online via GitHub Actions. |
-| [**launchingnests**](https://github.com/SymphonyIceAttack/launchingnests) ([Web](https://launchingnests.com)) | Next.js · Convex | Product launchpad platform built for solo builders to launch products and get traction. |
-| [**kitty-encode**](https://github.com/SymphonyIceAttack/kitty-encode) ([Web](https://kitty-encode.top)) | Next.js · Cloudflare | Collection of fast, privacy-friendly online encoding, hashing, and developer transformation tools. |
-| [**nihaoholidays**](https://github.com/SymphonyIceAttack/nihaoholidays) ([Web](https://nihaoholidays.com)) | Next.js · Cloudflare | Open-source guide and lunar calendar tools for exploring Chinese festivals and culture. |
+| [**pytoexe**](https://github.com/SymphonyIceAttack/pytoexe) | Next.js · GitHub Actions | Convert Python files to Windows `.exe` executables online via GitHub Actions. |
+| [**launchingnests**](https://github.com/SymphonyIceAttack/launchingnests) | Next.js · Convex | Product launchpad platform built for solo builders to launch products and get traction. |
+| [**kitty-encode**](https://github.com/SymphonyIceAttack/kitty-encode) | Next.js · Cloudflare | Collection of fast, privacy-friendly online encoding, hashing, and developer transformation tools. |
+| [**nihaoholidays**](https://github.com/SymphonyIceAttack/nihaoholidays) | Next.js · Cloudflare | Open-source guide and lunar calendar tools for exploring Chinese festivals and culture. |
 | [**nix-darwin**](https://github.com/SymphonyIceAttack/nix-darwin) | Nix · Shell | Declarative macOS workstation configuration (Nix, Helix, Yazi, Homebrew). |
 
 #### 💻 Tech Stack
