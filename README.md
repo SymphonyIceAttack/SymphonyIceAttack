@@ -55,9 +55,9 @@ Welcome to my GitHub page — the constant is change. I build **VTuber & live-st
 #### 💻 Tech Stack
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,rust,go,react,nextjs,tailwind,vite,threejs,nodejs,cloudflare,pnpm,nix,vitest,githubactions&perline=7&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,rust,go,react,nextjs,tailwind,vite,threejs,nodejs,cloudflare,pnpm,nix,vitest,githubactions&perline=7&theme=light" />
-  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts,rust,go,react,nextjs,tailwind,vite,threejs,nodejs,cloudflare,pnpm,nix,vitest,githubactions&perline=7" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Crust%2Cgo%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cthreejs%2Cnodejs%2Ccloudflare%2Cpnpm%2Cnix%2Cvitest%2Cgithubactions&perline=7&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts%2Crust%2Cgo%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cthreejs%2Cnodejs%2Ccloudflare%2Cpnpm%2Cnix%2Cvitest%2Cgithubactions&perline=7&theme=light" />
+  <img alt="Tech Stack" src="https://skillicons.dev/icons?i=ts%2Crust%2Cgo%2Creact%2Cnextjs%2Ctailwind%2Cvite%2Cthreejs%2Cnodejs%2Ccloudflare%2Cpnpm%2Cnix%2Cvitest%2Cgithubactions&perline=7" />
 </picture>
 
 <sub>Also working with: WebGL2 · Metal · Convex · Biome / Oxlint · Helix</sub>
